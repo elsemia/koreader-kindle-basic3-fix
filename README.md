@@ -78,7 +78,7 @@ This specific issue affects **Kindle Basic 3 and newer Kindles with firmware ≥
 
 ## Credits
 
-Discovered and documented by [@miaudev](https://github.com/miaudev) with technical assistance from Claude (Anthropic).
+Discovered and documented by [@elsemia](https://github.com/elsemia) with technical assistance from Claude (Anthropic).
 
 ## License
 
